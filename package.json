@@ -1,0 +1,32 @@
+{
+  "name": "jwt-auth-demo",
+  "version": "1.0.0",
+  "description": "Express REST API example for JWT login and authentication middleware",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "start:products": "node productService.js",
+    "dev:products": "nodemon productService.js",
+    "start:orders": "node orderService.js",
+    "dev:orders": "nodemon orderService.js",
+    "start:reports": "node reportService.js",
+    "dev:reports": "nodemon reportService.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "jwt",
+    "authentication"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
